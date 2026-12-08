@@ -1,6 +1,6 @@
-# Merah vs Biru — a point-and-click-free soccer game
+# Merah vs Biru — a soccer game (no point-and-click)
 
-A complete, original 5-a-side soccer game that runs in a desktop browser from
+A complete, original 5-a-side soccer game that runs in a desktop or mobile browser from
 a single static file. No network requests, no libraries, no build step.
 
 ## The story
@@ -58,6 +58,8 @@ Full Time result.
 - `LICENSE` — MIT.
 
 ## How to run
+
+**Prerequisites:** Node.js 22+ (needed to run `serve.ts` and `main.ts`).
 
 ```sh
 node serve.ts        # then open http://localhost:8080
